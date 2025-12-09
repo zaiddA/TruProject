@@ -22,14 +22,14 @@ const Layout = ({ children }) => {
               </svg>
             </div>
             <div className="retailo-brand">
-              <span className="retailo-label">Retailo</span>
+              <span className="retailo-label">TruPro</span>
               <span className="retailo-tagline">Sales Hub</span>
             </div>
           </div>
           <div className="user-info">
             <div className="profile-image">
               <img 
-                src="https://ui-avatars.com/api/?name=Prasom+Jain&background=4a90e2&color=fff&size=128&bold=true" 
+                src="https://ui-avatars.com/api/?name=Zaid&background=4a90e2&color=fff&size=128&bold=true" 
                 alt="Profile"
                 onError={(e) => {
                   e.target.style.display = 'none';
@@ -39,7 +39,7 @@ const Layout = ({ children }) => {
               <div className="profile-fallback">PJ</div>
             </div>
             <div className="user-details">
-              <span className="user-name">Prasom Jain</span>
+              <span className="user-name">Zaid</span>
               <span className="dropdown-arrow">▼</span>
             </div>
           </div>
@@ -95,4 +95,3 @@ const Layout = ({ children }) => {
 };
 
 export default Layout;
-
